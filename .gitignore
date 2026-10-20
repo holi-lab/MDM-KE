@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Large artifacts (computed or downloaded at runtime)
+stats/
+results/
+share/
+/*.pt
+/*.npz
+
+# Downloaded datasets
+data/multi_counterfact.json
+data/counterfact.json
+data/known_1000.json
+data/KAMEL/
+data/attribute_snippets.json
+data/idf.npy
+data/tfidf_vocab.json
+
+# Logs / local config
+*.log
+run_log.txt
+.env
+.env.local
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

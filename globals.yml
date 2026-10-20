@@ -1,0 +1,23 @@
+---
+  # Paths here may be absolute, project-relative, or contain ${ENV_VAR:-default}.
+  # Each value can also be overridden at runtime via the matching MDMKE_* env
+  # variable (e.g. MDMKE_STATS_DIR), which takes precedence over this file.
+
+  # Result files
+  RESULTS_DIR: "results"
+
+  # Data files
+  DATA_DIR: "data"
+
+  # Second-moment (mom2) covariance cache. Large; often shared across projects.
+  # Defaults to a project-local `stats/` directory; override via MDMKE_STATS_DIR
+  # to point at an existing external cache (e.g. a shared MEMIT stats folder).
+  STATS_DIR: "stats"
+
+  KV_DIR: "share/projects/rewriting-knowledge/kvs"
+
+  # Hyperparameters
+  HPARAMS_DIR: "hparams"
+
+  # Remote URLs
+  REMOTE_ROOT_URL: "https://memit.baulab.info"
